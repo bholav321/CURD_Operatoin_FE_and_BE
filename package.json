@@ -1,0 +1,19 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "curd operaton project",
+  "keywords": [
+    "Node"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "NA"
+  },
+  "license": "ISC",
+  "author": "Bhola",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm start"
+  }
+}
